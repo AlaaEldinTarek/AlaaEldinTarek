@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B95,100:6119BF&fontColor=FFFFFF&height=200&section=header&text=Alaa%20Eldin%20Tarek&fontSize=42&animation=fadeIn&fontAlignY=35&desc=Front-End%20%26%20Mobile%20Developer&descSize=20&descAlignY=55" alt="Alaa Eldin Tarek" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B95,100:6119BF&fontColor=FFFFFF&height=200&section=header&text=Alaa%20Eldin%20Tarek&fontSize=42&animation=fadeIn&fontAlignY=35&desc=Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20Desktop%20%E2%80%A2%20Automation&descSize=20&descAlignY=55" alt="Alaa Eldin Tarek" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF6B95&center=true&vCenter=true&width=520&lines=%F0%9F%9A%80+Front-End+Web+Developer;%E2%9A%9B%EF%B8%8F+React.js+%26+Next.js;%F0%9F%93%B1+Flutter+Mobile+Apps;%F0%9F%8E%A8+Building+beautiful+UIs;%F0%9F%A4%9D+Open+to+collaborate" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF6B95&center=true&vCenter=true&width=560&lines=%F0%9F%93%B1+Flutter+apps+-+Aura+(%D9%87%D8%A7%D9%84%D8%A9);%F0%9F%A4%96+AI+image+generator+-+Basar+AI;%F0%9F%AA%9A+AutoCAD+%E2%86%92+CNC+-+Smart-CNC;%F0%9F%8E%AE+C%23+%2F+.NET+desktop+-+MYBot;%E2%9A%9B%EF%B8%8F+React+%26+Next.js+front-end" alt="Typing SVG" />
 </a>
 
 <p>
@@ -20,31 +20,80 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Front-End Developer** from Egypt who builds responsive, fast and clean web apps with **React.js & Next.js** — and lately, cross-platform mobile apps with **Flutter**.
+I'm a developer from Egypt who started on the **front-end (React / Next.js)** and now builds whatever a real problem needs:
+**Flutter** mobile apps, **AI** web apps, **C# / .NET** desktop tools, and **Python** automation for a real CNC workshop.
 
-- 🔭 Currently building **[al-coder.com](https://al-coder.com)** and sharing what I learn on **[YouTube](https://www.youtube.com/@al-coder)**
-- 🌱 Diving deeper into **Next.js** and **Flutter / Dart**
+- 🔭 Building **Aura**, **Basar AI** and **Smart-CNC** (see below 👇)
+- 🎥 Sharing what I learn on **[YouTube](https://www.youtube.com/@al-coder)** and **[al-coder.com](https://al-coder.com)**
 - 🎓 Software Engineering graduate of the **ALX** program
-- 👯 Open to collaborating on **front-end & mobile projects**
-- 📫 Reach me at **[3laa.eldin.tarek@gmail.com](mailto:3laa.eldin.tarek@gmail.com)**
+- 👯 Open to collaborating on **mobile, web & automation projects**
+- 📫 **[3laa.eldin.tarek@gmail.com](mailto:3laa.eldin.tarek@gmail.com)**
 
 ## 🛠️ Tech Stack
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,materialui,nodejs,flutter,dart,git,github,vscode,figma&perline=8" alt="Tech stack" />
+    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,react,nextjs,ts,js,tailwind,html,css,py,fastapi,supabase,docker,cs,dotnet,nodejs,git,github,vscode,figma&perline=7" alt="Tech stack" />
   </a>
 </p>
 
-## 🚀 Featured Projects
+---
+
+## 🌟 Highlighted Work
+
+### ✨ Aura (هالة)
+**A 2-in-1 productivity & spiritual app** — task management and a full prayer system in one place.
+
+- ✅ Tasks with calendar view, reminders and Arabic / English support
+- 🕌 Prayer times with a choice of adhan voices (Abdul Basit, Alafasy, Sudais …)
+- ☁️ Google sign-in and cloud sync with Firebase
+
+`Flutter` `Dart` `Riverpod` `Firebase` · **[Repo →](https://github.com/AlaaEldinTarek/Aura)**
+
+### 🎨 Basar AI
+**Multi-brand social image generator** — create on-brand social media images for several brands from one dashboard.
+
+- 🏷️ Each brand keeps its own style, colours and assets
+- 🔐 Clerk auth, Supabase database / storage / vault
+- 🐳 One-command Docker setup
+
+`Next.js 14` `TypeScript` `FastAPI` `Supabase` `Docker` · **[Repo →](https://github.com/AlaaEldinTarek/basarai)**
+
+### 🪚 Smart-CNC
+**From an AutoCAD drawing to ready-to-cut CNC files** — used every day in a real wood workshop.
+
+- 📐 Reads parts straight from AutoCAD and checks every shape matches the drawing exactly
+- 🧩 Auto-nesting on 1220×2440 sheets (curved strips turned to nest inside each other to save sheets)
+- 🧱 Splits big walls into panels that fit the sheet, with numbered parts for assembly
+- ⚙️ Writes the G-code (`.tap`), cut lists and a numbered PDF for the workers
+
+`Python` `Shapely` `AutoLISP` `AutoCAD` `G-code` · 🔒 *Private*
+
+### 🤖 MYBot
+**Windows desktop automation client** for a classic online game, built as a full multi-project .NET solution.
+
+- 🖥️ Custom WinForms UI library with themes
+- 🌐 Network protocol engine and relay, game-state model, map / navigation
+- 🧪 xUnit tests and a one-file installer
+
+`C#` `.NET 8` `WinForms` `xUnit` · 🔒 *Private* — networking built on my public **[Silkroad.Net](https://github.com/AlaaEldinTarek/Silkroad.Net)**
+
+### 🛡️ TokenGuard
+**Open-source CLI that cuts AI coding-agent costs** — project maps, rules sync, cache-hygiene checks and cost per task, for any language and any agent.
+
+`Node.js` `JavaScript` · 🔒 *Coming soon*
+
+---
+
+## 🚀 More Projects
 
 | Project | Description | Tech |
 | :-- | :-- | :-- |
-| 🌐 **[al-coder.com](https://al-coder.com)** | My website for programming content | Web |
-| 💼 **[Portfolio](https://github.com/AlaaEldinTarek/Portfolio)** | My personal portfolio — [live demo](https://alaaeldintarek.github.io/Portfolio/) | HTML · CSS · JS |
-| ✨ **[Aura](https://github.com/AlaaEldinTarek/Aura)** | Cross-platform mobile app | Flutter · Dart |
-| 🕌 **[Waqty](https://github.com/AlaaEldinTarek/Waqty)** | Mobile app built with Flutter | Flutter · Dart |
 | 📖 **[Quran](https://github.com/AlaaEldinTarek/Quran)** | Quran Mushaf reader app | Flutter · Dart |
+| 🕰️ **[Waqty](https://github.com/AlaaEldinTarek/Waqty)** | Prayer-time & task app (Aura's first version) | Flutter · Dart |
+| 📦 **[Silkroad.Net](https://github.com/AlaaEldinTarek/Silkroad.Net)** | .NET networking library ([NuGet](https://www.nuget.org/packages/Silkroad/)) | C# |
+| 🌐 **[al-coder.com](https://al-coder.com)** | My website for programming content | Web |
+| 💼 **[Portfolio](https://github.com/AlaaEldinTarek/Portfolio)** | Personal portfolio — [live demo](https://alaaeldintarek.github.io/Portfolio/) | HTML · CSS · JS |
 | 🍋 **[Little Lemon](https://github.com/AlaaEldinTarek/little-lemon)** | Restaurant web app (Meta Front-End course) | React |
 
 ## 📊 GitHub Stats
