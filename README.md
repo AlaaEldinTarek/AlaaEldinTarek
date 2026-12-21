@@ -91,7 +91,6 @@ I'm a developer from Egypt who started on the **front-end (React / Next.js)** an
 | :-- | :-- | :-- |
 | 📖 **[Quran](https://github.com/AlaaEldinTarek/Quran)** | Quran Mushaf reader app | Flutter · Dart |
 | 🕰️ **[Waqty](https://github.com/AlaaEldinTarek/Waqty)** | Prayer-time & task app (Aura's first version) | Flutter · Dart |
-| 📦 **[Silkroad.Net](https://github.com/AlaaEldinTarek/Silkroad.Net)** | .NET networking library ([NuGet](https://www.nuget.org/packages/Silkroad/)) | C# |
 | 🌐 **[al-coder.com](https://al-coder.com)** | My website for programming content | Web |
 | 💼 **[Portfolio](https://github.com/AlaaEldinTarek/Portfolio)** | Personal portfolio — [live demo](https://alaaeldintarek.github.io/Portfolio/) | HTML · CSS · JS |
 | 🍋 **[Little Lemon](https://github.com/AlaaEldinTarek/little-lemon)** | Restaurant web app (Meta Front-End course) | React |
