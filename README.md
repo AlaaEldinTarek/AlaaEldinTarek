@@ -76,7 +76,7 @@ I'm a developer from Egypt who started on the **front-end (React / Next.js)** an
 - 🌐 Network protocol engine and relay, game-state model, map / navigation
 - 🧪 xUnit tests and a one-file installer
 
-`C#` `.NET 8` `WinForms` `xUnit` · 🔒 *Private* — networking built on my public **[Silkroad.Net](https://github.com/AlaaEldinTarek/Silkroad.Net)**
+`C#` `.NET 8` `WinForms` `xUnit` · 🔒 *Private*
 
 ### 🛡️ TokenGuard
 **Open-source CLI that cuts AI coding-agent costs** — project maps, rules sync, cache-hygiene checks and cost per task, for any language and any agent.
@@ -99,7 +99,7 @@ I'm a developer from Egypt who started on the **front-end (React / Next.js)** an
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AlaaEldinTarek&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AlaaEldinTarek&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
   <img height="170" src="https://streak-stats.demolab.com?user=AlaaEldinTarek&theme=tokyonight&hide_border=true" alt="GitHub streak" />
   <br/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlaaEldinTarek&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
