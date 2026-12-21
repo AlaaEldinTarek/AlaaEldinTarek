@@ -31,11 +31,32 @@ I'm a developer from Egypt who started on the **front-end (React / Next.js)** an
 
 ## 🛠️ Tech Stack
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,react,nextjs,ts,js,tailwind,html,css,py,fastapi,supabase,docker,cs,dotnet,nodejs,git,github,vscode,figma&perline=7" alt="Tech stack" />
-  </a>
-</p>
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="150"><b>📱 Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio" height="40" alt="Mobile" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🌐 Front-End</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css" height="40" alt="Front-End" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>⚙️ Back-End & AI</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,fastapi,nodejs,supabase,docker" height="40" alt="Back-End" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🖥️ Desktop</b></td>
+    <td><img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" height="40" alt="Desktop" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧰 Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma" height="40" alt="Tools" /></td>
+  </tr>
+</table>
+
+</div>
 
 ---
 
