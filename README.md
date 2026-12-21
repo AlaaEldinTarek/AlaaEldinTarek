@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-full-color-dark-bg.svg" />
+  <img src="assets/logo-full-color-light-bg.svg" width="340" alt="AL CODER" />
+</picture>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B95,100:6119BF&fontColor=FFFFFF&height=200&section=header&text=Alaa%20Eldin%20Tarek&fontSize=42&animation=fadeIn&fontAlignY=35&desc=Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20Desktop%20%E2%80%A2%20Automation&descSize=20&descAlignY=55" alt="Alaa Eldin Tarek" />
 
 <a href="https://git.io/typing-svg">
