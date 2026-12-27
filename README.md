@@ -12,10 +12,10 @@
 </a>
 
 <p>
-  <img src="https://img.shields.io/badge/Location-Egypt%20🇪🇬-FF6B95?style=flat-square" alt="Egypt" />
+  <img src="https://img.shields.io/badge/Location-Saudi%20Arabia%20🇸🇦-FF6B95?style=flat-square" alt="Saudi Arabia" />
   <a href="https://alaaeldintarek.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-6119BF?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://al-coder.com"><img src="https://img.shields.io/badge/al--coder.com-Website-FF6B95?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="al-coder.com" /></a>
-  <a href="https://drive.google.com/file/d/1__GnaOkUzcg1MM14VuRd5aOftucIA6fA/view?usp=sharing"><img src="https://img.shields.io/badge/CV-Download-2ea44f?style=flat-square&logo=googledrive&logoColor=white" alt="Download CV" /></a>
+  <a href="https://alaaeldintarek.github.io/Portfolio/certificates.html"><img src="https://img.shields.io/badge/Certificates-28-FF6B95?style=flat-square" alt="Certificates" /></a>
+  <a href="https://alaaeldintarek.github.io/Portfolio/Alaa-Eldin-Tarek-CV.pdf"><img src="https://img.shields.io/badge/CV-Download-2ea44f?style=flat-square" alt="Download CV" /></a>
   <img src="https://komarev.com/ghpvc/?username=AlaaEldinTarek&style=flat-square&color=6119BF&label=Profile+views" alt="Profile views" />
 </p>
 
@@ -25,12 +25,14 @@
 
 ## 👨‍💻 About Me
 
-I'm a developer from Egypt who started on the **front-end (React / Next.js)** and now builds whatever a real problem needs:
+I'm an Egyptian developer based in Saudi Arabia. I started on the **front-end (React / Next.js)** and now build whatever a real problem needs:
 **Flutter** mobile apps, **AI** web apps, **C# / .NET** desktop tools, and **Python** automation for a real CNC workshop.
 
-- 🔭 Building **Aura**, **Basar AI** and **Smart-CNC** (see below 👇)
-- 🎥 Sharing what I learn on **[YouTube](https://www.youtube.com/@al-coder)** and **[al-coder.com](https://al-coder.com)**
+- 🔭 Building **Aura** and **Smart-CNC** (see below 👇)
+- 🌱 Currently learning **AI coding agents** with [Ahmed Nagdy](https://nagdy.ai/classes), applied on Basar AI
+- 🎥 Sharing what I learn on **[YouTube](https://www.youtube.com/@al-coder)**
 - 🎓 Software Engineering graduate of the **ALX** program
+- 📜 **[28 programming and AI certificates](https://alaaeldintarek.github.io/Portfolio/certificates.html)**: Meta, IBM, Harvard CS50, 365 Data Science, Anthropic and Coursera
 - 👯 Open to collaborating on **mobile, web & automation projects**
 - 📫 **[3laa.eldin.tarek@gmail.com](mailto:3laa.eldin.tarek@gmail.com)**
 
@@ -50,6 +52,10 @@ I'm a developer from Egypt who started on the **front-end (React / Next.js)** an
   <tr>
     <td align="center"><b>⚙️ Back-End & AI</b></td>
     <td><img src="https://skillicons.dev/icons?i=py,fastapi,nodejs,supabase,docker" height="40" alt="Back-End" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧠 AI & Data</b></td>
+    <td><code>LLMs</code> <code>AI agents</code> <code>LangChain</code> <code>OpenAI API</code> <code>Pinecone</code> <code>pandas</code> <code>Jupyter</code> <code>Claude Code</code></td>
   </tr>
   <tr>
     <td align="center"><b>🖥️ Desktop</b></td>
@@ -79,8 +85,8 @@ I'm a developer from Egypt who started on the **front-end (React / Next.js)** an
 ### 🎨 Basar AI
 **Multi-brand social image generator** — create on-brand social media images for several brands from one dashboard.
 
-- 🏷️ Each brand keeps its own style, colours and assets
-- 🔐 Clerk auth, Supabase database / storage / vault
+- 🎓 The practice app of [Ahmed Nagdy's course](https://nagdy.ai/classes): I work on my own fork and have added 100+ commits
+- 🖼️ Variation and Edit for generated images, and reuse of earlier generations
 - 🐳 One-command Docker setup
 
 `Next.js 14` `TypeScript` `FastAPI` `Supabase` `Docker` · **[Repo →](https://github.com/AlaaEldinTarek/basarai)**
@@ -117,7 +123,6 @@ I'm a developer from Egypt who started on the **front-end (React / Next.js)** an
 | :-- | :-- | :-- |
 | 📖 **[Quran](https://github.com/AlaaEldinTarek/Quran)** | Quran Mushaf reader app | Flutter · Dart |
 | 🕰️ **[Waqty](https://github.com/AlaaEldinTarek/Waqty)** | Prayer-time & task app (Aura's first version) | Flutter · Dart |
-| 🌐 **[al-coder.com](https://al-coder.com)** | My website for programming content | Web |
 | 💼 **[Portfolio](https://github.com/AlaaEldinTarek/Portfolio)** | Personal portfolio — [live demo](https://alaaeldintarek.github.io/Portfolio/) | HTML · CSS · JS |
 | 🍋 **[Little Lemon](https://github.com/AlaaEldinTarek/little-lemon)** | Restaurant web app (Meta Front-End course) | React |
 
